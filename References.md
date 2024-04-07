@@ -15,3 +15,5 @@
 ### Deciding on the migration library
 - https://www.reddit.com/r/golang/comments/z9rjl0/picking_a_database_migration_tool_for_go_projects/
 - https://github.com/golang-migrate/migrate/issues/510
+- https://github.com/pressly/goose
+- https://atlasgo.io/blog/2022/12/01/picking-database-migration-tool#feature-comparison
