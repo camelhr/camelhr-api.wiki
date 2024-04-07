@@ -1,5 +1,17 @@
+### Deciding on the router
+- https://github.com/go-chi/chi
+- https://www.reddit.com/r/golang/comments/18hih8m/what_router_do_you_prefer_using_with_nethttp/
+- https://www.reddit.com/r/golang/comments/nfah1r/whats_your_recommended_router_gorilla_vs_gochi_vs/
+- https://www.reddit.com/r/golang/comments/1834bis/chi_vs_fiber_and_centrifuge_vs_gorilla_which_one/
+- https://www.reddit.com/r/golang/comments/xn2dsk/chi_gin_mux_fiber_or_standard_library/
+- https://github.com/go-chi/chi/issues/91
+
 ### Deciding on the logging library
 - [What Is Structured Logging](https://sematext.com/glossary/structured-logging/)
 - https://betterstack.com/community/guides/logging/best-golang-logging-libraries/#benchmarking-go-logging-packages
 - https://betterstack.com/community/guides/logging/zerolog/
 - https://github.com/rs/zerolog/wiki/Who-uses-zerolog
+
+### Deciding on the migration library
+- https://www.reddit.com/r/golang/comments/z9rjl0/picking_a_database_migration_tool_for_go_projects/
+- https://github.com/golang-migrate/migrate/issues/510
