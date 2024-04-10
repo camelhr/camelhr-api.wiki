@@ -17,6 +17,7 @@
 - https://github.com/golang-migrate/migrate/issues/510
 - https://github.com/pressly/goose
 - https://atlasgo.io/blog/2022/12/01/picking-database-migration-tool#feature-comparison
+- https://betterprogramming.pub/searching-for-best-approach-in-go-migrations-c3fa52afadb0
 
 ### Deciding on go testing & mocking library
 - https://www.reddit.com/r/golang/comments/t3cbsv/testing_frameworks_which_to_use/
