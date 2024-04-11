@@ -25,3 +25,8 @@
 - https://www.reddit.com/r/golang/comments/16oiufi/comment/k1lgp4y/
 - https://www.reddit.com/r/golang/comments/qe4a1c/what_mocking_framework_do_you_prefer/
 - https://www.reddit.com/r/golang/comments/11ke9m7/comment/jb71rjr/
+
+### Deciding on postgres driver
+- https://github.com/lib/pq?tab=readme-ov-file#status
+- https://devandchill.com/posts/2020/05/go-lib/pq-or-pgx-which-performs-better/
+- https://preslav.me/2022/05/13/pq-or-pgx-choosing-the-right-postgresql-golang-driver/
