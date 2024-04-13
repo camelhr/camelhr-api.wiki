@@ -21,5 +21,5 @@
 
 - Fix lints
   ```
-  golangci-lint --fix
+  golangci-lint run --fix
   ```
