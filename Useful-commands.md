@@ -16,7 +16,7 @@
   golangci-lint run --fix
   ```
 
-- Print all the active linters
+- Print all the enabled & disabled linters
   ```
   golangci-lint linters
   ```
