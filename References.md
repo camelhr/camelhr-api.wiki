@@ -30,3 +30,7 @@
 - https://github.com/lib/pq?tab=readme-ov-file#status
 - https://devandchill.com/posts/2020/05/go-lib/pq-or-pgx-which-performs-better/
 - https://preslav.me/2022/05/13/pq-or-pgx-choosing-the-right-postgresql-golang-driver/
+
+### Deciding on integration tests
+- https://github.com/ory/dockertest
+- https://medium.com/@suuum/testing-in-golang-part-2-database-integration-tests-ad6880de22b4
