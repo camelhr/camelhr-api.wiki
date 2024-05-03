@@ -9,6 +9,16 @@
 
   # convert report to html
   xsltproc -o report.html report.xsl report.xml
+
+  # open report.html
+  open report.html
+  ```
+
+- Create html coverage report
+  ```
+  go test -v -coverprofile coverage.out ./...
+  go tool cover -html coverage.out -o coverage.html
+  open coverage.html
   ```
 
 - Fix lints (only autofix linter issues will be fixed, others needs to be fixed manually)
